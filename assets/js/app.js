@@ -8,16 +8,16 @@ window.addEventListener("load", function () {
 // تغیر رنگ بک گراند هدر با کمی اسکرول عمودی
 window.addEventListener('scroll', function () {
     const nav = document.querySelector('.navbar');
-    const topbar =document.querySelector('.topbar-container')
+    // const topbar =document.querySelector('.topbar-container')
     
     if (window.scrollY > 50) {
       nav.classList.add('scrolled');
-      topbar.classList.add('scrolled');
+    //   topbar.classList.add('scrolled');
     } else {
       nav.classList.remove('scrolled');
-      topbar.classList.remove('scrolled');
+    //   topbar.classList.remove('scrolled');
     }
-  });
+});
 
 // اسکرول خودکار و انیمیشن اسلایدر
 // اسلایدر با افکت محو شدن و ظاهر شدن (Crossfade)
@@ -164,8 +164,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const moveX = mouseX * speed;
             const moveY = mouseY * speed;
 
-            image.style.transform =
-                `translate(${moveX}px, ${moveY}px)`;
+            image.style.setProperty("--move-x", `${moveX}px`);
+            image.style.setProperty("--move-y", `${moveY}px`);
 
         });
 
@@ -175,7 +175,82 @@ document.addEventListener("DOMContentLoaded", () => {
     cafeSection.addEventListener("mouseleave", () => {
 
         images.forEach((image) => {
-            image.style.transform = "translate(0, 0)";
+            image.style.setProperty("--move-x", "0px");
+            image.style.setProperty("--move-y", "0px");
+        });
+
+    });
+
+});
+
+// فعال شدن دکمه های پخش صدا و فیلم در عرض992پیکسل
+const aboutVideo = document.querySelector('.aboutus-video');
+function setAboutVideoMode() {
+
+    if (!aboutVideo) return;
+
+    if (window.innerWidth < 992) {
+
+        // حالت موبایل و تبلت
+        aboutVideo.muted = true;
+        aboutVideo.loop = true;
+        aboutVideo.controls = false;
+
+        aboutVideo.play().catch(() => {});
+
+    } else {
+
+        // حالت دسکتاپ
+        aboutVideo.pause();
+        aboutVideo.muted = false;
+        aboutVideo.loop = false;
+        aboutVideo.controls = true;
+    }
+}
+setAboutVideoMode();
+window.addEventListener('resize', setAboutVideoMode);
+
+//  اکاردئون
+document.querySelectorAll('.accordion-list').forEach(list => {
+
+    const items = list.querySelectorAll('.accordion-item');
+
+    items.forEach(item => {
+
+        const button = item.querySelector('.accordion-btn');
+        const content = item.querySelector('.accordion-content');
+
+        // تنظیم وضعیت اولیه
+        button.setAttribute('aria-expanded', 'false');
+        content.style.maxHeight = '0px';
+
+        button.addEventListener('click', () => {
+
+            const isOpen = item.classList.contains('active');
+
+            // بستن تمام آیتم های همین لیست
+            items.forEach(otherItem => {
+
+                otherItem.classList.remove('active');
+
+                const otherButton = otherItem.querySelector('.accordion-btn');
+                const otherContent = otherItem.querySelector('.accordion-content');
+
+                otherButton.setAttribute('aria-expanded', 'false');
+                otherContent.style.maxHeight = '0px';
+
+            });
+
+            // اگر آیتم بسته بود، بازش کن
+            if (!isOpen) {
+
+                item.classList.add('active');
+
+                button.setAttribute('aria-expanded', 'true');
+                content.style.maxHeight = content.scrollHeight + 'px';
+
+            }
+
         });
 
     });

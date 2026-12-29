@@ -13,189 +13,216 @@
 </head>
 
 <body>
+    <h1>صفحه غذاهای ایرانی</h1>
+    <!-- تاپ بار -->
+    <div class="topbar-container">
+        <div class="adress-topbar-container">
+            <address class="topbar-items">
+                <svg class="svg-icons">
+                    <use href="./assets/images/icon-svg/sprite.svg#pinDrop-icon"></use>
+                </svg>
+                <span class="span">کرج ،محمدشهر ،روبروی تلوزیون شهری ،پلاک21</span>
+            </address>
+            
+            <div class="separator"></div>
+
+            <div class="topbar-items">
+                <svg class="svg-icons">
+                    <use href="./assets/images/icon-svg/sprite.svg#schedule-icon"></use>
+                </svg>
+                <span class="span">تایم کاری: 8صبح تا 10شب</span>
+            </div>
+
+        </div>
+
+        <div class="contact-topbar-container">
+            <a href="tel: +98-9026469030" class="topbar-items">
+                <span class="span">09026469030</span>
+                <svg class="svg-icons">
+                    <use href="./assets/images/icon-svg/sprite.svg#call-icon"></use>
+                </svg>
+            </a>
+
+            <div class="separator"></div>
+
+            <a href="mailto: resturan-sarashpaz@gmail.com" class="topbar-items">
+                <span class="span">resturan-sarashpaz@gmail.com</span>
+                <svg class="svg-icons">
+                    <use href="./assets/images/icon-svg/sprite.svg#mail-icon"></use>
+                </svg>
+            </a>
+        </div>
+    </div>
+
     <!-- هدر -->
-    <div class="header">
-        <div class="navbar">
-            <div class="login">
-                <a class="login-icon" href="login.html">
-                    <img src="./assets/image/icon-svg/person.svg" alt="ثبت نام">
-                </a>
-            </div>
-
-            <div class="mobile-login"> <!--  دکمه ورود و ثبت نام برای ریسپانسیو -->
-                <div class="signin-btn"> <!-- دکمه ورود  -->
-                    <a href="login.html">
-                        <p>ورود</p>
-                    </a>
-                </div>
-
-                <div class="signup-btn"> <!-- دکمه ثبت نام  -->
-                    <a href="submit.html">
-                        <p>ثبت نام</p>
-                    </a>
-                </div>
-            </div>
-
-            <div class="logo">
-                <img src="./assets/images/general-medi/images/logo.webp" alt="سرآشپز">
-            </div>
-        </div>
-
-        <div class="menu"> <!-- منو همبرگری -->
-            <input type="checkbox" class="checkbox"> <!-- اکتیو کردن منو با چکباکس -->
-            <div class="hamburger-lines"> <!-- ساخت خطوط منوی کشویی -->
-                <span class="line line1"></span>
-                <span class="line line2"></span>
-                <span class="line line3"></span>
-            </div>
-            <div class="menu-items"> <!-- محتوای داخل منوی همبرگری -->
-                <h2 class="menu-title">منو سایت سرآشپز</h2>
-                <ul class="card-center">
-                    <li>
-                        <a class="menu-link" href="index.html">
-                            <h2 class="menu-item">صفحه اصلی</h2>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="menu-link" href="iranian-menu.html">
-                            <h2 class="menu-item">غذاهای اصلی</h2>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="menu-link" href="deserts-menu.html">
-                            <h2 class="menu-item">دسر</h2>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="menu-link" href="drinks-menu.html">
-                            <h2 class="menu-item">نوشیدنی ها</h2>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="menu-link" href="contact.html">
-                            <h2 class="menu-item">ارتباط با ما</h2>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="site-features">
-            <h2 class="feature-title">سفارش آنلاین غذا از رستوران سر آشپز</h2>
+    <header class="slider-container">
+        <!-- قسمت هدر فیکس -->
+        <div class="header-container navbar">
+            <!-- لوگو رستوران -->
+            <img class="logo-img" src="./assets/images/general-medi/images/logo.webp" alt="لوگو رستوران سرآشپز">
+            
+            <!-- سرچ باکس رستوران -->
             <div class="content-search">
-                <input type="search" class="search-box" placeholder="غذای مورد علاقتو اینجا سرچ کن">
+                <input type="search" class="search-box" placeholder="دنبال غذای مورد علاقت میگردی؟">
                 <button type="button" class="search-btn">جستوجو</button>
             </div>
-            <div class="features">
-                <img class="feature-item" src="./assets/image/icon-svg/storefront.svg" alt="خرید آنلاین">
-                <img class="feature-item" src="./assets/image/icon-svg/schedule.svg" alt="ارسال سریع">
-                <img class="feature-item" src="./assets/image/icon-svg/shopping.svg" alt=">پرداخت انلاین">
-                <p class="feature-text">خرید آنلاین</p>
-                <p class="feature-text">ارسال سریع</p>
-                <p class="feature-text">پرداخت انلاین</p>
+
+            <!-- قسمت ثبت نام -->
+             <button class="regester-btn">
+                <a class="regester-link" href="login.html">
+                    <svg class="svg-icons">
+                        <use href="./assets/images/icon-svg/sprite.svg#person-icon"></use>
+                    </svg>
+                    <p>ثبت نام</p>
+                </a>
+             </button>
+
+            <!-- قسمت منوی همبرگری -->
+            <div class="menu">  <!-- منو همبرگری -->
+                <input type="checkbox" class="checkbox">  <!-- اکتیو کردن منو با چکباکس -->
+                <div class="hamburger-lines"> <!-- ساخت خطوط منوی کشویی -->
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </div>
+                <div class="menu-items"> <!-- محتوای داخل منوی همبرگری -->
+                    <h2 class="menu-title">منو سایت سرآشپز</h2>
+                    <ul class="card-center">
+                        <li>
+                            <a class="menu-link" href="index.html"><h2 class="menu-item">صفحه اصلی</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="iranian-menu.html"><h2 class="menu-item">غذاهای ایرانی</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="foreign-menu.html"><h2 class="menu-item">غذاهای خارجی</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="fastfood-menu.html"><h2 class="menu-item">فست فود ها</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="cafe-bakery.html"><h2 class="menu-item">کافه بیکری</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="book-table.html"><h2 class="menu-item">رزرو میز</h2></a>
+                        </li>
+
+                        <li>
+                            <a class="menu-link" href="about-us.html"><h2 class="menu-item">درباره ما</h2></a>
+                        </li>
+                    </ul>
+                    <img class="etemad-logo" src="./assets/images/general-medi/images/zarin-pal.webp" alt="">
+                    <img class="etemad-logo" src="./assets/images/general-medi/images/E-namad.webp" alt="">
+                </div>
             </div>
         </div>
-    </div>
 
-    <!-- لیست تخیف -->
-    <div class="title-off">
-        <h1>تخفیفات ویژه و دائمی رستوران سرآشپز</h1>
-    </div>
+        <!-- قسمت باکس اسلایدی -->
+         <div class="slider-wrapper">
+            <div class="carousel">
+                <div class="slide interior-slider">
+                    <div class="info-container">
+                        <h3 class="slider-title">جایی برای طعم‌های ماندگار</h3>
+                        <p class="slider-info">فضایی دلنشین برای تجربه غذاهای متنوع و ساختن لحظه‌های به‌یادماندنی.</p>
+                        <a class="slider-btn bouble-btn" href="about-us.html">درباره ما بیشتر بخوانید</a>
+                    </div>
+                </div>
 
-    <div class="container-off-food">
-        <div class="off-food food1">
-            <img class="img_off_food" src="./assets/image/foods/10.jpg" alt="خورشت انار">
-            <p>خورشت انار</p>
-            <div class="off-info">
-                <h3>20%</h3>
+                <div class="slide iranian-slider">
+                    <div class="info-container">
+                        <h3 class="slider-title">طعم اصیل ایرانی</h3>
+                        <p  class="slider-info">مجموعه‌ای از غذاهای اصیل ایرانی با طعمی آشنا و خاطره‌انگیز.</p>
+                        <a class="slider-btn bouble-btn" href="iranian-menu.html">مشاهده منوی ایرانی</a>
+                    </div>
+                </div>
+
+                <div class="slide foreign-slider">
+                    <div class="info-container">
+                        <h3 class="slider-title">سفری به طعم‌های جهان</h3>
+                        <p class="slider-info">تجربه‌ای از طعم‌های محبوب و متفاوت از گوشه‌وکنار جهان.</p>
+                        <a class="slider-btn bouble-btn" href="iranian-menu.html">مشاهده منوی خارجی</a>
+                    </div>
+                </div>
+
+                <div class="slide fastfood-slider">
+                    <div class="info-container">
+                        <h3 class="slider-title">طعمی که نمی‌توان از آن گذشت</h3>
+                        <p class="slider-info">پیتزا، برگر، ساندویچ و سوخاری؛ انتخابی برای عاشقان فست‌ فود.</p>
+                        <a class="slider-btn bouble-btn" href="fastfood-menu.html">مشاهده منوی فست‌ فود</a>
+                    </div>
+                </div>
+
+                <div class="slide cafe-bakery-slider">
+                    <div class="info-container">
+                        <h3 class="slider-title">شیرینیِ لحظه‌های شما با کافه بیکری</h3>
+                        <p class="slider-info">از کیک و کوکی تا کروسان، شیرینی و نان‌های تازه و خوش‌عطر.</p>
+                        <a class="slider-btn bouble-btn" href="cafe-bakery.html">مشاهده کافه بیکری</a>
+                    </div>
+                </div>
             </div>
-        </div>
+             <!-- فلش‌های جابه‌جایی اسلاید -->
+            <button class="slider-arrow prev" type="button"
+                aria-label="اسلاید قبلی">
+                &#10095;
+            </button>
 
-        <div class="off-food food2">
-            <img class="img_off_food" src="./assets/image/foods/15.jpg" alt="دلمه">
-            <p>دلمه</p>
-            <div class="off-info">
-                <h3>15%</h3>
-            </div>
-        </div>
-
-        <div class="off-food food3">
-            <img class="img_off_food" src="./assets/image/foods/30.jpg" alt="استیک">
-            <p>استیک</p>
-            <div class="off-info">
-                <h3>25%</h3>
-            </div>
-        </div>
-
-        <div class="off-food food4">
-            <img class="img_off_food" src="./assets/image/deserts/74.jpg" alt="ژله موزی">
-            <p>ژله موزی</p>
-            <div class="off-info">
-                <h3>10%</h3>
-            </div>
-        </div>
-
-        <div class="off-food food5">
-            <img class="img_off_food" src="./assets/image/foods/23.jpg" alt="سالاد ماکارانی">
-            <p>سوپ</p>
-            <div class="off-info">
-                <h3>10%</h3>
-            </div>
-        </div>
-
-        <div class="off-food food6">
-            <img class="img_off_food" src="./assets/image/drinks/60.jpg" alt="سالاد ماکارانی">
-            <p>دوغ </p>
-            <div class="off-info">
-                <h3>5%</h3>
-            </div>
-        </div>
-    </div>
+            <button class="slider-arrow next" type="button"
+                aria-label="اسلاید بعدی">
+                &#10094;
+            </button>
+         </div>
+    </header>
 
     <!-- لیست انتخاب غذا -->
     <div class="blog-center">
         <article class="card">
             <div class="card-side card-front">
-                <img class="img_select_food" src="./assets/image/3.jpg" alt="ایرانی">
+                <img class="img_select_food" src="./assets/image/3.jpg" alt="سنتی">
             </div>
+
             <div class="card-side card-back">
-                <a href="#irani-food"><button class="btn-select-food">برو به اون قسمت</button></a>
+                <a href="#traditional-food"><button class="btn-select-food">برو به اون قسمت</button></a>
             </div>
         </article>
 
         <article class="card">
             <div class="card-side card-front">
-                <img class="img_select_food" src="./assets/image/4.jpg" alt="آش و سوپ">
+                <img class="img_select_food" src="./assets/image/4.jpg" alt="شمالی">
             </div>
             <div class="card-side card-back">
-                <a href="#soup"><button class="btn-select-food">برو به اون قسمت</button></a>
+                <a href="#Northern Dishes"><button class="btn-select-food">برو به اون قسمت</button></a>
             </div>
         </article>
 
         <article class="card">
             <div class="card-side card-front">
-                <img class="img_select_food" src="./assets/image/5.jpg" alt="استیک"></a>
+                <img class="img_select_food" src="./assets/image/5.jpg" alt="جنوبی"></a>
             </div>
             <div class="card-side card-back">
-                <a href="#estack"><button class="btn-select-food">برو به اون قسمت</button></a>
+                <a href="#Southern Dishes"><button class="btn-select-food">برو به اون قسمت</button></a>
             </div>
         </article>
 
         <article class="card">
             <div class="card-side card-front">
-                <img class="img_select_food" src="./assets/image/6.jpg" alt="پیتزا">
+                <img class="img_select_food" src="./assets/image/6.jpg" alt="ترکی">
             </div>
             <div class="card-side card-back">
-                <a href="#pizza"><button class="btn-select-food">برو به اون قسمت</button></a>
+                <a href="#Turkish Foods"><button class="btn-select-food">برو به اون قسمت</button></a>
             </div>
         </article>
     </div>
 
     <!-- لیست غذاها -->
-    <h2 id="irani-food" class="titel-food">غذاهای ایرانی <span>(رو عکس ها کلیک کنید)</span></h2>
+    <h2 id="traditional-food" class="titel-food">غذاهای سنتی <span>(رو عکس ها کلیک کنید)</span></h2>
     <div class="menu-foods">
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/9.jpg" alt="قرمه سبزی">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/traditional/gormeh-sabzi.jfif" alt="قرمه سبزی">
             <div class="info-food">
                 <div>
                     <p>نام غذا : قرمه سبزی</p>
@@ -205,8 +232,78 @@
             </div>
         </article>
 
+        <!-- شمالی -->
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/10.jpg" alt="خورشت ناردون">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/traditional/geimeh.jfif" alt="خورشت قیمه">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : خورشت قیمه</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/traditional/kabab-kobideh.jfif" alt="کباب کوبیده">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : کباب کوبیده</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <h2 id="Northern Dishes" class="titel-food">غذاهای شمالی<span>(رو عکس ها کلیک کنید)</span></h2>
+    <div class="menu-foods">
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Anarbij.webp" alt="اناربیج">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : اناربیج</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Bay_Leaf_Dolma.webp" alt="سوپ">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : سوپ</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/khoreshte_anare_mosamma.webp" alt="خورشت انار مسما">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : خورشت انار مسما</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Mirza_Ghasemi.webp" alt="میرزا قاسمی">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : میرزاقاسمی</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Nardoon Stew.webp" alt="خورشت ناردون">
             <div class="info-food">
                 <div>
                     <p>نام غذا : خورشت ناردون</p>
@@ -217,10 +314,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/11.jpg" alt="جوجه و کباب برگ">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Okra Stew.webp" alt="خورشت بامیه">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : جوجه و برگ</p>
+                    <p>نام غذا : خورشت بامیه</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -228,10 +325,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/12.jpg" alt="دیزی">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Pela_Kabab.webp" alt="پالا کباب">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : دیزی</p>
+                    <p>نام غذا : پالا کباب</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -239,10 +336,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/13.jpg" alt="زرشک پلو با مرغ">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Shami_Kebab.webp" alt="شامی کباب">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : زرشک پلوبامرغ</p>
+                    <p>نام غذا : شامی کباب</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -250,10 +347,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/14.jpg" alt="قاطی پلو">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Sir_Ghalieh.webp" alt="سیر قلیه">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : قاطی پلو</p>
+                    <p>نام غذا : سیر قلبه</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -261,87 +358,7 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/15.jpg" alt="دلمه برگ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : دلمه برگ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/16.jpg" alt="کوفته">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : کوفته</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-    </div>
-
-    <h2 id="soup" class="titel-food">آش و سوپ <span>(رو عکس ها کلیک کنید)</span></h2>
-    <div class="menu-foods">
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/18.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/19.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/20.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/21.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/22.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/23.jpg" alt="آش">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Sour_Kebab.webp" alt="آش">
             <div class="info-food">
                 <div>
                     <p>نام غذا : آش</p>
@@ -352,10 +369,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/24.jpg" alt="سوپ">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Steamed_rice_with_whitefish.webp" alt="شویدپلو با ماهی سفید">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : سوپ</p>
+                    <p>نام غذا : شوید پلو با ماهی سفید</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -363,10 +380,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/25.jpg" alt="سوپ">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Stuffed_Chicken.webp" alt="مرغ شکم پر">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : سوپ</p>
+                    <p>نام غذا : مرغ شکم پر</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -374,43 +391,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/26.jpg" alt="سوپ">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Northern Dishes/Vavishka.webp" alt="واویشکا">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/27.jpg" alt="آش">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : آش</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/28.jpg" alt="سوپ">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : سوپ</p>
-                    <p>قیمت : ۲۳۰تومان</p>
-                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/29.jpg" alt="آش">
-            <div class="info-food">
-                <div>
-                    <p>نام غذا : آش</p>
+                    <p>نام غذا : واویشکا</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -418,10 +402,10 @@
         </article>
     </div>
 
-    <h2 id="estack" class="titel-food">استیک <span>(رو عکس ها کلیک کنید)</span></h2>
+    <h2 id="Southern Dishes" class="titel-food">غذاهای جنوبی <span>(رو عکس ها کلیک کنید)</span></h2>
     <div class="menu-foods">
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/30.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Ahvazi-style Herb Stew.webp" alt="استیک">
             <div class="info-food">
                 <div>
                     <p>نام غذا : استیک</p>
@@ -432,7 +416,29 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/31.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Bushehri Balalit.webp" alt="بلالیت بوشهری">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : بلالیت بوشهری</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Bushehri Gheimeh.webp" alt="قیمه بوشهری">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : قیمه بوشهری</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Fish Havari.webp" alt="استیک">
             <div class="info-food">
                 <div>
                     <p>نام غذا : استیک</p>
@@ -443,10 +449,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/32.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Gabuli Polo.webp" alt="قلیه پلو">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : استیک</p>
+                    <p>نام غذا : قلیه پلو</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -454,10 +460,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/33.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Ghalieh Mahi.webp" alt="قلیه ماهی">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : استیک</p>
+                    <p>نام غذا : قلیه ماهی</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -465,10 +471,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/34.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Khorma Polo.webp" alt="خرما پلو">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : استیک</p>
+                    <p>نام غذا :خرما پلو</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -476,10 +482,43 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/35.jpg" alt="استیک">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Khuzestani Nafleh.webp" alt="نافله خوزستانی">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : استیک</p>
+                    <p>نام غذا :نافله خوزستانی</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Roasted Fish.webp" alt="قلیه ماهی">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : قلیه ماهی</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Shrimp dumplings.webp" alt="قلیه ماهی">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : قلیه ماهی</p>
+                    <p>قیمت : ۲۳۰تومان</p>
+                    <a href="#"><button class="btn-order">سفارش غذا</button></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card-foods">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Southern Dishes/Shrimp Ghalieh.webp" alt="قلیه ماهی">
+            <div class="info-food">
+                <div>
+                    <p>نام غذا : قلیه ماهی</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -487,13 +526,13 @@
         </article>
     </div>
 
-    <h2 id="pizza" class="titel-food">پیتزا <span>(رو عکس ها کلیک کنید)</span></h2>
+    <h2 id="Turkish Foods" class="titel-food">غذاهای ترکی <span>(رو عکس ها کلیک کنید)</span></h2>
     <div class="menu-foods">
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/36.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Bay Leaf Dolma.webp" alt="دلمه برگ بو">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : دلمه برگ بو</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -501,10 +540,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/37.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Cabbage Dolma.webp" alt="دلمه کلم">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : دلمه کلم</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -512,10 +551,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/38.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Carrot Stew.webp" alt="خورشت هویج">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : خورشت هویج</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -523,10 +562,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/39.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Duimaj.webp" alt="دویماج">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : دویماج</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -534,10 +573,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/40.jpeg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Green Bean Patties.webp" alt="کته لوبیاسبز">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : کته لوبیاسبز</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -545,10 +584,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/41.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Khagineh.webp" alt="خاگینه">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : خاگینه</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -556,10 +595,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/42.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Leek Fritters.webp" alt="کوکوسبزی">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : کوکوسبزی</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -567,10 +606,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/43.jpeg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Qarni Yariq.webp" alt="قانی یاریخ">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : قارنی یاریخ</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
@@ -578,10 +617,10 @@
         </article>
 
         <article class="card-foods">
-            <img class="img-foods" src="./assets/image/foods/44.jpg" alt="پیتزا">
+            <img class="img-foods" src="./assets/images/foods/food-iranian/Turkish Foods/Suti Polo.webp" alt="سوتی پلو">
             <div class="info-food">
                 <div>
-                    <p>نام غذا : پیتزا</p>
+                    <p>نام غذا : سوتی پلو</p>
                     <p>قیمت : ۲۳۰تومان</p>
                     <a href="#"><button class="btn-order">سفارش غذا</button></a>
                 </div>
